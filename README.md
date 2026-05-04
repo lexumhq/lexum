@@ -19,7 +19,7 @@ Lexum is a control-plane programming language where system behavior is defined a
 
 A .lex file defines what must be true, and the runtime enforces it deterministically.
 
-```
+```lexum
 auth.lex
 network.lex
 storage.lex
@@ -74,6 +74,13 @@ Implementation repositories will be maintained separately:
 For documentation and overview:
 
 [LEXUM](https://lexumhq.netlify.app)
+
+---
+
+## RFC
+
+All changes to Lexum must be proposed through RFCs.
+Unstructured feature requests will be closed.
 
 ---
 

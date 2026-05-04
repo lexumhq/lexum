@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Lexum Documentation
+    url: https://lexumhq.netlify.app
+    about: Please read documentation before opening an issue
